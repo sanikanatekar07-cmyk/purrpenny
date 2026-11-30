@@ -1,0 +1,8 @@
+{
+  "name": "Purrpenny",
+  "description": "Interactive financial literacy companion for young adults with structured India-focused lessons, budgeting tools, gamified streaks, and Penny AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
